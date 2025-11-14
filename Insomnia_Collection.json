@@ -1,0 +1,275 @@
+{
+  "_type": "export",
+  "__export_format": 4,
+  "__export_date": "2025-11-13T00:00:00.000Z",
+  "__export_source": "insomnia.desktop.app:v2023.5.8",
+  "resources": [
+    {
+      "_id": "req_get_all_options",
+      "parentId": "fld_options",
+      "modified": 1731456000000,
+      "created": 1731456000000,
+      "url": "{{ _.base_url }}/api/options",
+      "name": "GET - Получить все опции",
+      "description": "Получить список всех опций",
+      "method": "GET",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "value": "{{ _.api_key }}",
+          "id": "pair_X-API-Key"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1731456000000,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_get_option_by_id",
+      "parentId": "fld_options",
+      "modified": 1731456000000,
+      "created": 1731456000000,
+      "url": "{{ _.base_url }}/api/options/{{ _.option_id }}",
+      "name": "GET - Получить опцию по ID",
+      "description": "Получить опцию по её ID",
+      "method": "GET",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "value": "{{ _.api_key }}",
+          "id": "pair_X-API-Key"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1731455999000,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_post_create_option",
+      "parentId": "fld_options",
+      "modified": 1731456000000,
+      "created": 1731456000000,
+      "url": "{{ _.base_url }}/api/options",
+      "name": "POST - Создать опцию",
+      "description": "Создать новую опцию",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"name\": \"site_name\",\n  \"value\": \"Мой сайт\"\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "value": "{{ _.api_key }}",
+          "id": "pair_X-API-Key"
+        },
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_Content-Type"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1731455998000,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_put_update_option",
+      "parentId": "fld_options",
+      "modified": 1731456000000,
+      "created": 1731456000000,
+      "url": "{{ _.base_url }}/api/options/{{ _.option_id }}",
+      "name": "PUT - Обновить опцию",
+      "description": "Обновить существующую опцию",
+      "method": "PUT",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"name\": \"site_name\",\n  \"value\": \"Обновленное название\"\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "value": "{{ _.api_key }}",
+          "id": "pair_X-API-Key"
+        },
+        {
+          "name": "Content-Type",
+          "value": "application/json",
+          "id": "pair_Content-Type"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1731455997000,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_delete_option",
+      "parentId": "fld_options",
+      "modified": 1731456000000,
+      "created": 1731456000000,
+      "url": "{{ _.base_url }}/api/options/{{ _.option_id }}",
+      "name": "DELETE - Удалить опцию",
+      "description": "Удалить опцию по ID",
+      "method": "DELETE",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "value": "{{ _.api_key }}",
+          "id": "pair_X-API-Key"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1731455996000,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_test_invalid_key",
+      "parentId": "fld_auth_tests",
+      "modified": 1731456000000,
+      "created": 1731456000000,
+      "url": "{{ _.base_url }}/api/options",
+      "name": "Тест - Неверный API-ключ",
+      "description": "Проверка обработки неверного API-ключа",
+      "method": "GET",
+      "body": {},
+      "parameters": [],
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "value": "wrong_key_12345",
+          "id": "pair_X-API-Key"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1731455995000,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_test_no_key",
+      "parentId": "fld_auth_tests",
+      "modified": 1731456000000,
+      "created": 1731456000000,
+      "url": "{{ _.base_url }}/api/options",
+      "name": "Тест - Без API-ключа",
+      "description": "Проверка обработки запроса без API-ключа",
+      "method": "GET",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "metaSortKey": -1731455994000,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "fld_options",
+      "parentId": "wrk_options_api",
+      "modified": 1731456000000,
+      "created": 1731456000000,
+      "name": "Options",
+      "description": "CRUD операции с опциями",
+      "environment": {},
+      "environmentPropertyOrder": null,
+      "metaSortKey": -1731456000000,
+      "_type": "request_group"
+    },
+    {
+      "_id": "fld_auth_tests",
+      "parentId": "wrk_options_api",
+      "modified": 1731456000000,
+      "created": 1731456000000,
+      "name": "Auth Tests",
+      "description": "Тесты аутентификации",
+      "environment": {},
+      "environmentPropertyOrder": null,
+      "metaSortKey": -1731455995000,
+      "_type": "request_group"
+    },
+    {
+      "_id": "wrk_options_api",
+      "parentId": null,
+      "modified": 1731456000000,
+      "created": 1731456000000,
+      "name": "Options API",
+      "description": "RESTful API для управления опциями",
+      "scope": "collection",
+      "_type": "workspace"
+    },
+    {
+      "_id": "env_base",
+      "parentId": "wrk_options_api",
+      "modified": 1731456000000,
+      "created": 1731456000000,
+      "name": "Base Environment",
+      "data": {
+        "base_url": "http://localhost/IPR2",
+        "api_key": "test_api_key_12345",
+        "option_id": "1"
+      },
+      "dataPropertyOrder": {
+        "&": ["base_url", "api_key", "option_id"]
+      },
+      "color": null,
+      "isPrivate": false,
+      "metaSortKey": 1731456000000,
+      "_type": "environment"
+    }
+  ]
+}
+
